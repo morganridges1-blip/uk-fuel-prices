@@ -1,8 +1,8 @@
 {
-  "refreshed_at": "2026-12-04T04:01:39.992814+00:00",
-  "duration_seconds": 10.1,
+  "refreshed_at": "2026-12-05T11:40:14.003556+00:00",
+  "duration_seconds": 10.27,
   "stats": {
-    "generated_at": "2026-12-04T04:01:39Z",
+    "generated_at": "2026-12-05T11:40:13Z",
     "total_raw_records": 790,
     "total_stations": 787,
     "e10_count": 787,
@@ -35,7 +35,7 @@
       "status_code": 403,
       "bytes_fetched": 0,
       "error": "HTTP 403: Forbidden",
-      "duration_sec": 0.34
+      "duration_sec": 0.52
     },
     {
       "name": "applegreen",
@@ -48,7 +48,7 @@
       "status_code": null,
       "bytes_fetched": 0,
       "error": "Network error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)",
-      "duration_sec": 0.16
+      "duration_sec": 0.23
     },
     {
       "name": "asda",
@@ -61,7 +61,7 @@
       "status_code": 200,
       "bytes_fetched": 175729,
       "error": null,
-      "duration_sec": 0.22
+      "duration_sec": 0.25
     },
     {
       "name": "bp",
@@ -74,7 +74,7 @@
       "status_code": 403,
       "bytes_fetched": 0,
       "error": "HTTP 403: Forbidden",
-      "duration_sec": 0.35
+      "duration_sec": 0.32
     },
     {
       "name": "mfg",
@@ -87,7 +87,7 @@
       "status_code": 403,
       "bytes_fetched": 0,
       "error": "HTTP 403: Forbidden",
-      "duration_sec": 0.44
+      "duration_sec": 0.56
     },
     {
       "name": "morrisons",
@@ -100,7 +100,7 @@
       "status_code": null,
       "bytes_fetched": 0,
       "error": "Network error: [Errno -2] Name or service not known",
-      "duration_sec": 0.06
+      "duration_sec": 0.1
     },
     {
       "name": "sainsburys",
@@ -113,7 +113,7 @@
       "status_code": null,
       "bytes_fetched": 0,
       "error": "Network error: [Errno -3] Temporary failure in name resolution",
-      "duration_sec": 9.75
+      "duration_sec": 9.9
     },
     {
       "name": "shell",
@@ -126,7 +126,7 @@
       "status_code": 403,
       "bytes_fetched": 0,
       "error": "HTTP 403: Forbidden",
-      "duration_sec": 0.22
+      "duration_sec": 0.84
     },
     {
       "name": "tesco",
@@ -139,7 +139,7 @@
       "status_code": 200,
       "bytes_fetched": 119035,
       "error": null,
-      "duration_sec": 0.6
+      "duration_sec": 0.58
     }
   ],
   "rejected_price_count": 20,
