@@ -1,26 +1,28 @@
 {
-  "refreshed_at": "2026-12-09T16:12:01.241719+00:00",
-  "duration_seconds": 10.32,
+  "refreshed_at": "2026-12-10T17:53:22.966499+00:00",
+  "duration_seconds": 10.44,
   "stats": {
-    "generated_at": "2026-12-09T16:12:01Z",
-    "total_raw_records": 790,
-    "total_stations": 787,
-    "e10_count": 787,
-    "e5_count": 444,
-    "b7_standard_count": 787,
-    "b7_premium_count": 354,
-    "stale_count": 0,
+    "generated_at": "2026-12-10T17:53:22Z",
+    "total_raw_records": 855,
+    "total_stations": 851,
+    "e10_count": 834,
+    "e5_count": 472,
+    "b7_standard_count": 846,
+    "b7_premium_count": 360,
+    "stale_count": 64,
     "rejected_price_count": 20,
-    "kent_count": 17,
-    "south_east_count": 102,
+    "kent_count": 21,
+    "south_east_count": 110,
     "brand_counts": {
       "Asda": 756,
+      "Applegreen": 64,
       "Asda Fuel": 23,
       "Esso": 7,
       "Valero": 1
     },
     "sources": {
-      "asda": 790
+      "asda": 790,
+      "applegreen": 65
     }
   },
   "feed_statuses": [
@@ -35,7 +37,7 @@
       "status_code": 403,
       "bytes_fetched": 0,
       "error": "HTTP 403: Forbidden",
-      "duration_sec": 0.37
+      "duration_sec": 0.26
     },
     {
       "name": "applegreen",
@@ -44,11 +46,11 @@
       "format": "json",
       "primary": false,
       "filepath": "data/raw/applegreen.json",
-      "success": false,
-      "status_code": null,
-      "bytes_fetched": 0,
-      "error": "Network error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)",
-      "duration_sec": 0.17
+      "success": true,
+      "status_code": 200,
+      "bytes_fetched": 13175,
+      "error": null,
+      "duration_sec": 1.03
     },
     {
       "name": "asda",
@@ -61,7 +63,7 @@
       "status_code": 200,
       "bytes_fetched": 175729,
       "error": null,
-      "duration_sec": 0.2
+      "duration_sec": 0.35
     },
     {
       "name": "bp",
@@ -74,7 +76,7 @@
       "status_code": 403,
       "bytes_fetched": 0,
       "error": "HTTP 403: Forbidden",
-      "duration_sec": 0.23
+      "duration_sec": 0.25
     },
     {
       "name": "mfg",
@@ -87,7 +89,7 @@
       "status_code": 403,
       "bytes_fetched": 0,
       "error": "HTTP 403: Forbidden",
-      "duration_sec": 0.41
+      "duration_sec": 0.64
     },
     {
       "name": "morrisons",
@@ -100,7 +102,7 @@
       "status_code": null,
       "bytes_fetched": 0,
       "error": "Network error: [Errno -2] Name or service not known",
-      "duration_sec": 0.08
+      "duration_sec": 0.09
     },
     {
       "name": "sainsburys",
@@ -113,7 +115,7 @@
       "status_code": null,
       "bytes_fetched": 0,
       "error": "Network error: [Errno -3] Temporary failure in name resolution",
-      "duration_sec": 10.01
+      "duration_sec": 10.02
     },
     {
       "name": "shell",
@@ -126,7 +128,7 @@
       "status_code": 403,
       "bytes_fetched": 0,
       "error": "HTTP 403: Forbidden",
-      "duration_sec": 0.38
+      "duration_sec": 0.53
     },
     {
       "name": "tesco",
@@ -139,7 +141,7 @@
       "status_code": 200,
       "bytes_fetched": 119035,
       "error": null,
-      "duration_sec": 0.79
+      "duration_sec": 1.1
     }
   ],
   "rejected_price_count": 20,
